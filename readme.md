@@ -39,7 +39,7 @@ conversation(opts)
       .shouldEqual('Welcome back', 'This is the reprompt')
 	    // assert not Equals
       .shouldNotEqual('Wrong answer', 'Wrong reprompt')
- 	    // assert that repsonse contains the text
+	    // assert that response contains the text
       .shouldContain('Welcome')
   	  // assert that the response matches the given Regular Expression
       .shouldMatch(/Welcome(.*)back/)
